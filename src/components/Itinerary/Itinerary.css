@@ -1,0 +1,82 @@
+.itinerary-page {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0 1rem;
+  text-align: center;
+  background-color: var(--bg);
+  margin-top: 5%;
+}
+
+.itinerary-image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.num-days-input {
+  margin: 1rem 0;
+}
+
+.num-days-input input {
+  margin-left: 0.5rem;
+  width: 60px;
+  padding: 0.3rem;
+}
+
+.days-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+  
+}
+
+.day-card {
+  flex: 1 1 300px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #fdfdfd;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  
+}
+
+.day-card h3 {
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+.day-card ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.day-card li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  padding: 0.3rem 0;
+  border-radius: 4px;
+}
+
+/* Color coding for time slots */
+.morning {
+  background-color: #fffbe6;
+}
+
+.afternoon {
+  background-color: #e6f7ff;
+}
+
+.evening {
+  background-color: #fff0f6;
+}
+
+.time-icon {
+  margin-right: 0.5rem;
+  color: #39f8e2;
+}
+
+

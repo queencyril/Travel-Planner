@@ -1,0 +1,16 @@
+.popular-destinations {
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--bg);
+  margin-top: 40px;
+}
+
+.popular-destination-title{
+  color: var(--accent);
+}
+
+.popular-destination-para{
+  font-size: 0.85rem;
+  color: #555555be;
+  margin: -12px 0 30px 0;
+}

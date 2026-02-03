@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap");
+
+.page-logo_link span {
+  color: var(--accent);
+}
+
+.footer {
+  background: var(--bg);
+  color: var(--accent);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-logo {
+  font-weight: bold;
+}
+
+.logo-first-letter {
+  font-size: 26px;
+  margin-left: 2px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.3s;
+  font-size: 14px;
+  margin: 0 24px;
+}
+
+.footer-links a:hover {
+  color: var(--icons);
+}
+
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+}
+
+.footer-socials a {
+  color: var(--icons);
+  font-size: 1rem;
+  transition: color 0.3s;
+  margin: 0 24px;
+}
+
+.footer-socials a:hover {
+  color: var(--icons);
+}
+
+.logo-word {
+  color: var(--muted);
+}
+
+footer {
+  height: 20vh;
+  font-size: 0.8rem;
+  margin-top: 20px;
+ 
+}
+
+.footer-text {
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+}

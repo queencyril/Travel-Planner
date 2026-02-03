@@ -1,0 +1,41 @@
+:root {
+  --max-width: 1000px;
+  --accent: #09433c;
+  --muted: #666;
+  --bg: rgba(239, 236, 236, 0.9) ;
+  --icons: #34b3a4c1;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  color: #111;
+  line-height: 1.4;
+  padding: 0;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* container utilities */
+.destination-page,
+.itinerary-page {
+  max-width: 100%;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+/* footer */
+.footer {
+  border-top: 1px solid #eee;
+  padding: 1rem;
+  text-align: center;
+  color: var(--muted);
+}
